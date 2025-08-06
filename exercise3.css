@@ -1,0 +1,18 @@
+* {
+    padding: 0px;
+    margin: 0;
+    box-sizing: content-box;
+}
+button {
+    background-color: gainsboro;
+    color: black;
+    padding: 5px;
+    border-radius: 1px;
+    border: 1px gainsboro;
+
+}
+button:active {
+    background-color: red;
+    color: white;
+    border: red;
+}

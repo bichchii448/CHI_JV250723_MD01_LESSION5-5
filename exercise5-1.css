@@ -1,0 +1,13 @@
+div {
+    background-color: bisque;
+    color: white;
+    padding: 30px;
+    margin: 2px;
+    text-align: center;
+    transition: 1s;
+    width: 90px;
+    height: 50px;
+}
+ div:hover {
+    background-color: gray;
+ }

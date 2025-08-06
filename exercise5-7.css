@@ -1,0 +1,22 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.box1 .box2 {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+}
+.box1{
+    background-color: aliceblue;
+    z-index: 1;
+    text-align: center;
+}
+.box2{
+    background-color: blue;
+    z-index: 2;
+}
+.box1 :hover {
+    transform: scale(2);
+}

@@ -1,0 +1,15 @@
+div {
+    background-color: rgb(59, 57, 53);
+    color: white;
+    padding: 30px;
+    margin: 2px;
+    text-align: center;
+    transition: 1s;
+    width: 90px;
+    height: 50px;
+    font-size: large;
+}
+ div:hover {
+    border-radius: 50%;
+    transition: 1s;
+ }
